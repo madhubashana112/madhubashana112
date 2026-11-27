@@ -52,9 +52,9 @@ I build across **web, data, and everyday problems** — from soil dashboards<br/
 <p><a href="https://github.com/madhubashana112/gta6-after-the-sun"><strong>Explore the game repository →</strong></a></p>
 </td>
 <td width="50%" valign="top">
-<img src="assets/sinhala-lyrics-oled.svg" width="100%" alt="Sinhala Lyrics OLED — video-synced lyrics on Arduino" />
+<a href="https://github.com/madhubashana112/sinhala-lyrics-oled"><img src="assets/sinhala-lyrics-oled.svg" width="100%" alt="Sinhala Lyrics OLED — video-synced lyrics on Arduino" /></a>
 <p>A Windows player syncs Sinhala bitmap lyrics and animated emoji to an Arduino Mega 2560 OLED over USB, including during seeks and replays.</p>
-<p><strong>Private project</strong> · Arduino, C++, C# and WPF</p>
+<p><a href="https://github.com/madhubashana112/sinhala-lyrics-oled"><strong>Explore the repository →</strong></a> · Arduino, C++, C# and WPF</p>
 </td>
 </tr>
 </table>
@@ -80,7 +80,7 @@ I build across **web, data, and everyday problems** — from soil dashboards<br/
 ## The complete collection
 
 
-All 17 publicly visible repositories, including project versions, experiments, a learning fork, and this profile repository.
+Public projects, including project versions, experiments, a learning fork, and this profile repository.
 
 ### 🧠 AI & data projects
 
@@ -106,6 +106,12 @@ All 17 publicly visible repositories, including project versions, experiments, a
 | Repository | Overview |
 | :--- | :--- |
 | [**gta6-after-the-sun**](https://github.com/madhubashana112/gta6-after-the-sun) | GTA VI: After the Sun · Unofficial static browser game · HTML |
+
+### 🔌 Hardware & desktop
+
+| Repository | Overview |
+| :--- | :--- |
+| [**sinhala-lyrics-oled**](https://github.com/madhubashana112/sinhala-lyrics-oled) | Sinhala lyrics synced from a Windows player to an Arduino Mega 2560 OLED |
 
 ### 📋 STT project collection
 
