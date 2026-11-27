@@ -46,10 +46,15 @@ I build across **web, data, and everyday problems** — from soil dashboards<br/
 </td>
 </tr>
 <tr>
-<td colspan="2" align="center">
-<a href="https://github.com/madhubashana112/gta6-after-the-sun"><img src="assets/gta6.svg" width="600" alt="GTA VI After the Sun — unofficial browser game" /></a>
+<td width="50%" valign="top">
+<a href="https://github.com/madhubashana112/gta6-after-the-sun"><img src="assets/gta6.svg" width="100%" alt="GTA VI After the Sun — unofficial browser game" /></a>
 <p><strong>GTA VI: After the Sun</strong> — an unofficial static browser game and a new addition to my game-development experiments.</p>
 <p><a href="https://github.com/madhubashana112/gta6-after-the-sun"><strong>Explore the game repository →</strong></a></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/sinhala-lyrics-oled.svg" width="100%" alt="Sinhala Lyrics OLED — video-synced lyrics on Arduino" />
+<p>A Windows player syncs Sinhala bitmap lyrics and animated emoji to an Arduino Mega 2560 OLED over USB, including during seeks and replays.</p>
+<p><strong>Private project</strong> · Arduino, C++, C# and WPF</p>
 </td>
 </tr>
 </table>
@@ -67,6 +72,7 @@ I build across **web, data, and everyday problems** — from soil dashboards<br/
 | Interfaces | JavaScript · React · Vite · HTML |
 | Data & APIs | Python · FastAPI · Recharts |
 | Maps & applications | Leaflet · Firebase · Progressive Web Apps |
+| Hardware & desktop | Arduino · C++ · C# · WPF |
 | Version control | Git · GitHub |
 
 <a id="directory"></a>
